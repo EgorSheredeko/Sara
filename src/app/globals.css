@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #FDFCFB;
+  --color-foreground: #1A1A1A;
+  --color-accent-pink: #E8B4B4;
+}
+
+:root {
+  --background: #FDFCFB;
+  --foreground: #1A1A1A;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Стили для заголовков */
+h1, h2, h3, .font-serif {
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  letter-spacing: -0.05em;
+}
+
+/* Эффект сетки */
+.bg-grid-sakura {
+  background-image: 
+    linear-gradient(#E8B4B4 1px, transparent 1px), 
+    linear-gradient(90deg, #E8B4B4 1px, transparent 1px);
+  background-size: 80px 80px;
+  opacity: 0.1;
+}
+
+/* Стилизация выделения текста */
+::selection {
+  background-color: #fce7f3;
+  color: #db2777;
+}
+
+/* Кастомный скроллбар */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E8B4B4;
+}
+
+/* Анимация плавания */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+/* Вертикальный текст */
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+html {
+  scroll-behavior: smooth;
+}
